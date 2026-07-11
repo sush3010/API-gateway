@@ -1,0 +1,14 @@
+{
+  "id": "query-logs",
+  "name": "Query Logs",
+  "description": "Query logs with filters",
+  "service": "logger-manager",
+  "method": "GET",
+  "path": "/api/v1/logs",
+  "query_params": {
+    "service": "my-service",
+    "level": "ERROR",
+    "page": "1",
+    "page_size": "50"
+  }
+}

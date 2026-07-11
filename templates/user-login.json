@@ -1,0 +1,12 @@
+{
+  "id": "user-login",
+  "name": "User Login",
+  "description": "Authenticate a user and get access token",
+  "service": "user-management",
+  "method": "POST",
+  "path": "/api/v1/auth/login",
+  "body": {
+    "username": "admin",
+    "password": "password123"
+  }
+}

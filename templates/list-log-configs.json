@@ -1,0 +1,8 @@
+{
+  "id": "list-log-configs",
+  "name": "List Log Configs",
+  "description": "Get all log configurations",
+  "service": "logger-manager",
+  "method": "GET",
+  "path": "/api/v1/log-configs"
+}

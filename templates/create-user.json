@@ -1,0 +1,13 @@
+{
+  "id": "create-user",
+  "name": "Create User",
+  "description": "Create a new user account",
+  "service": "user-management",
+  "method": "POST",
+  "path": "/api/v1/users",
+  "body": {
+    "username": "newuser",
+    "email": "user@example.com",
+    "password": "SecurePass123!"
+  }
+}

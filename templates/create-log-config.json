@@ -1,0 +1,13 @@
+{
+  "id": "create-log-config",
+  "name": "Create Log Config",
+  "description": "Create a new log configuration",
+  "service": "logger-manager",
+  "method": "POST",
+  "path": "/api/v1/log-configs",
+  "body": {
+    "service_name": "my-service",
+    "log_level": "INFO",
+    "format": "json"
+  }
+}

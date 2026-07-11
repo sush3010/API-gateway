@@ -1,0 +1,43 @@
+# Binaries
+bin/
+dist/
+*.exe
+*.exe~
+*.dll
+*.so
+*.so.*
+*.dylib
+
+# Test output
+*.test
+*.out
+
+# Dependencies
+vendor/
+go.sum
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Environment
+.env
+.env.local
+
+# Web
+web/node_modules/
+web/build/
+web/dist/
+web/.env.local
+web/npm-debug.log*
+web/yarn-debug.log*
+web/yarn-error.log*
+
+# Temporary
+tmp/
+temp/
+*.tmp

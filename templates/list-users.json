@@ -1,0 +1,12 @@
+{
+  "id": "list-users",
+  "name": "List Users",
+  "description": "Get all users with pagination",
+  "service": "user-management",
+  "method": "GET",
+  "path": "/api/v1/users",
+  "query_params": {
+    "page": "1",
+    "page_size": "10"
+  }
+}
